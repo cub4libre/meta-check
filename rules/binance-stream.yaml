@@ -1,0 +1,13 @@
+# Binance 直播 / 实时推送 WebSocket（Zashboard 常见：nbstream.binance.com:443）
+# 须排在 geosite:binance → 🟨 Binance 之前，才能与交易主站分开选节点
+payload:
+  - '+.nbstream.binance.com'
+  - 'nbstream.binance.com'
+  - '+.stream.binance.com'
+  - 'stream.binance.com'
+  - '+.fstream.binance.com'
+  - 'fstream.binance.com'
+  - '+.dstream.binance.com'
+  - 'dstream.binance.com'
+  - '+.sstream.binance.com'
+  - 'sstream.binance.com'
