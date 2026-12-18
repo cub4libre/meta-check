@@ -1,0 +1,9 @@
+# 币安关联风控盾（AWS WAF / ThreatMetrix）与广场直播流
+# awswaf / online-metrix 为第三方公共风控域名，绑入 Binance 组以确保领盾 IP 与访问币安 IP 一致
+payload:
+  - '+.awswaf.com'
+  - 'awswaf.com'
+  - '+.online-metrix.net'
+  - 'online-metrix.net'
+  - '+.bblivestream.com'
+  - 'bblivestream.com'
